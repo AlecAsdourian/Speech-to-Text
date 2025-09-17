@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Datasets
+dat/
+*.wav
+*.mp3
+*.flac
+
+# TensorBoard
+runs/
+code/Speech-to-Text/*/
+
+# Models
+models/
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training logs
+*.log
+events.out.tfevents.*
+
+# Claude Code instructions
+CLAUDE.md
