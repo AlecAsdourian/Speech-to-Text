@@ -44,6 +44,3 @@ Thumbs.db
 # Training logs
 *.log
 events.out.tfevents.*
-
-# Claude Code instructions
-CLAUDE.md
